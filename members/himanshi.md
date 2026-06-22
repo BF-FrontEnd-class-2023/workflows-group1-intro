@@ -2,7 +2,7 @@
 
 Email: <saxena.himanshi11@gmail.com>
 
-Mobile: +32 474128655
+Mobile: +32 *********
 
 LinkedIn Profile: <https://www.linkedin.com/in/himanshi-saxena>
 
